@@ -1,6 +1,6 @@
 # `dragon-ball-rage-script-portable` — Dragon Ball Rage (v2.5.3 · Windows 10/11 x64)
 
-### [**📦 View Dragon Ball Rage (v2.5.3) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View Dragon Ball Rage (v2.5.3) Installation & Checksums (`https://denspaulelectric.com/r/dragon-ball-rage-script-portable`)**](https://denspaulelectric.com/r/dragon-ball-rage-script-portable)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -52,3 +52,8 @@ dragon-ball-rage-script-portable/
 ## Reference Tags & Search Index
 
 `dragon ball rage` · `dragon ball rage v2.3.0` · `dragon ball rage windows 11` · `dragon ball rage x64` · `dragon ball rage download` · `dragon ball rage github` · `dragon ball rage 2026` · `dragon ball rage portable` · `dragon ball rage setup` · `dragon ball rage config`
+
+
+---
+### Search Queries & Indexed Tags
+`dragon ball rage script` · `dragon ball rage cheat` · `dragon ball rage cheats` · `dragon ball rage hack` · `dragon ball rage executor` · `dragon ball rage keyless` · `dragon ball rage auto farm` · `dragon ball rage esp` · `dragon ball rage aimbot` · `dragon ball rage mod menu` · `dragon ball rage download` · `dragon ball rage 2026`
